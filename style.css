@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.box {
+  height: 150px;
+  width: 90%;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 65px;
+  flex-direction: column;
+  margin-top: 110px;
+}
+
+.box input {
+  width: 95%;
+  margin-bottom: 10px;
+}
+
+.box button {
+  width: 1170px;
+  height: 30px;
+  border: none;
+  background-color: green;
+  color: white;
+}
+.box-a {
+  height: 50px;
+  width: 90%;
+  border: 1px solid black;
+  margin-top: 30px;
+  margin-left: 62px;
+  padding-left: 1160px;
+  padding-top: 10px;
+}
+
+.box-a button {
+  border: none;
+  background-color: red;
+  color: white;
+  height: 30px;
+  width: 50px;
+}
